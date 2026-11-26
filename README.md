@@ -6,6 +6,11 @@ Windows system-tray app that keeps **NumLock on** while World of Warcraft is run
 **Company:** Sulton Systems  
 **License:** [MIT](LICENSE) — free to use, copy, modify, and share however you want.
 
+## Contributors
+
+- **SultonMRP** — project author
+- **Cursor Grok 4.6** — implementation (app, installer, GitHub release)
+
 ## Download
 
 Get binaries from [Releases](https://github.com/SultonMRP/WowNumLocker/releases):

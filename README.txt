@@ -1,6 +1,7 @@
 WoW Numlocker - Visual Studio Code project
 Author: SultonMRP
 Company: Sulton Systems
+Contributors: SultonMRP; Cursor Grok 4.6 (implementation)
 
 What it does:
 - Lives in the system tray (gold icon idle, green when a WoW window is open and NumLock is on).
